@@ -1,34 +1,12 @@
 import { defineConfig } from "vite";
 import react from "@vitejs/plugin-react";
-import { viteStaticCopy } from "vite-plugin-static-copy";
 
 export default defineConfig({
-  plugins: [
-    react(),
-
-    viteStaticCopy({
-      targets: [
-        {
-          src: "node_modules/qpdf-run/src/worker.js",
-          dest: "qpdf",
-        },
-        {
-          src: "node_modules/qpdf-run/vendor/qpdf/qpdf.js",
-          dest: "qpdf",
-        },
-        {
-          src: "node_modules/qpdf-run/vendor/qpdf/qpdf.wasm",
-          dest: "qpdf",
-        },
-      ],
-    }),
-  ],
+  plugins: [react()],
 
   build: {
     target: "es2020",
-
     assetsInlineLimit: 0,
-
     sourcemap: false,
   },
 
