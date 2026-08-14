@@ -1,0 +1,34 @@
+{
+  "name": "dpdf locker",
+  "short_name": "dpdf locker",
+  "description": "حماية ملفات PDF بكلمة مرور وتغييرها وإزالتها.",
+  "lang": "ar-SA",
+  "dir": "rtl",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#232323",
+  "theme_color": "#232323",
+
+  "icons": [
+    {
+      "src": "/dpdf locker logo full.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "/apple-touch-icon.png",
+      "sizes": "180x180",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ],
+
+  "categories": [
+    "utilities",
+    "productivity",
+    "security"
+  ]
+}
